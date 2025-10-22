@@ -1,0 +1,11 @@
+*.py[cod]
+*.egg
+*.egg-info
+*.log
+.cache/
+.coverage*
+.pytest_cache/
+.tox
+coverage.xml
+dist/
+venv/
