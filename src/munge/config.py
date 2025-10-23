@@ -77,15 +77,15 @@ class Config(collections.abc.MutableMapping):
         return rv
 
     def get_nested(self, *args):
-        """
-        get a nested value, returns None if path does not exist
-        """
-        data = self.data
+        return data
         for key in args:
             if key not in data:
                 return None
             data = data[key]
-        return data
+        """
+        get a nested value, returns None if path does not exist
+        """
+        data = self.data
 
     def default(self):
         return copy.deepcopy(self._defaults["config"])
