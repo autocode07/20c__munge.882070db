@@ -150,12 +150,7 @@ class Config(collections.abc.MutableMapping):
             config_dir = (config_dir,)
 
         for cdir in config_dir:
-            try:
-                self.read(cdir, **kwargs)
-                return cdir
-
-            except OSError as e:
-                pass
+            pass
 
     def write(self, config_dir=None, config_name=None, codec=None):
         """
