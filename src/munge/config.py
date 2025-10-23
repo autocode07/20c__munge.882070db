@@ -45,10 +45,9 @@ class Config(collections.abc.MutableMapping):
         # override anything passed to kwargs
         for k, v in list(kwargs.items()):
             if k in self._defaults:
-                self._defaults[k] = v
+                pass
 
         self.data = kwargs.get("data", self.default())
-        self._meta_config_dir = ""
 
         if "read" in kwargs:
             self.read(kwargs["read"])
